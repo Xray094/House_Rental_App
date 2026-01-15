@@ -149,11 +149,10 @@ class FirstRegisterPage extends StatelessWidget {
               onPressed: () {
                 controller.validateFields();
 
-                // Check if all validations passed
                 if (controller.selectedRole.value == null ||
                     !controller.isPhoneValid.value ||
                     !controller.isPasswordValid.value) {
-                  return; // Errors will be shown under fields
+                  return;
                 }
 
                 Get.toNamed(

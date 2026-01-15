@@ -26,7 +26,6 @@ class CreateApartmentController extends GetxController {
   var selectedFeatures = <String>[].obs;
   final List<String> availableFeatures = ["Wifi", "Elevator", "Gym", "Parking"];
 
-  // Error state variables
   var titleError = ''.obs;
   var descError = ''.obs;
   var priceError = ''.obs;
